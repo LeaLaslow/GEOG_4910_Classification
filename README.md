@@ -122,3 +122,8 @@ Submit all code and output as a RMarkdown HTML document
 ---
 
 Fim
+
+Here is a graph I completed for another class
+
+<img width="1389" height="464" alt="cause_of_death_bar" src="https://github.com/user-attachments/assets/5715b28f-a0ec-4341-adda-cc870110e055" />
+
